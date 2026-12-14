@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="DOLRIR ONE — produits de confort et couches adultes en Tunisie.">
+  <title>DOLRIR ONE | Boutique</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">D</span><span>DOLRIR <b>ONE</b><small>CONFORT AU QUOTIDIEN</small></span></a>
+  <nav><a href="#products">Boutique</a><a href="#delivery">Livraison</a><a href="#contact">Contact</a></nav>
+  <button class="cart-button" id="openCart">Panier <span id="cartCount">0</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow">BIENVENUE CHEZ DOLRIR ONE</span>
+      <h1>Le confort,<br><em>chaque jour.</em></h1>
+      <p>Découvrez notre sélection de produits de confort pour adultes. Commandez simplement et contactez-nous pour toute question.</p>
+      <a class="primary-link" href="#products">Découvrir les produits <span>→</span></a>
+      <div class="hero-note">Commande simple · Paiement à la livraison selon disponibilité</div>
+    </div>
+    <div class="hero-art"><div class="art-circle"></div><div class="art-card"><span>DO</span><strong>Votre confort<br>est notre priorité.</strong><small>DOLRIR ONE · TUNISIE</small></div><div class="art-pill">SERVICE CLIENT</div></div>
+  </section>
+  <section class="trust-row"><div>✓ Produits présentés clairement</div><div>✓ Commande par WhatsApp</div><div>✓ Livraison via transporteur</div></section>
+  <section class="section" id="products"><div class="section-heading"><div><span class="eyebrow">NOTRE SÉLECTION</span><h2>Nos produits</h2></div><p>Choisissez un produit pour l’ajouter à votre panier.</p></div>
+    <div id="productGrid" class="product-grid"></div>
+  </section>
+  <section class="delivery-section" id="delivery"><div><span class="eyebrow">LIVRAISON EN TUNISIE</span><h2>Votre commande,<br>en toute simplicité.</h2><p>Les commandes sont confirmées par notre équipe. La livraison est organisée avec notre partenaire transporteur Kolixy, selon les conditions du compte vendeur.</p></div><div class="delivery-steps"><div><b>01</b><span>Choisissez vos produits</span></div><div><b>02</b><span>Envoyez votre commande</span></div><div><b>03</b><span>Notre équipe confirme les détails</span></div><div><b>04</b><span>Expédition et suivi selon Kolixy</span></div></div></section>
+  <section class="contact-section" id="contact"><div><span class="eyebrow">UNE QUESTION ?</span><h2>Parlons-en.</h2><p>Contactez-nous pour vérifier la disponibilité, les tailles et les frais de livraison.</p></div><a class="primary-link" id="contactLink" href="#">Contacter sur WhatsApp →</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">D</span><span>DOLRIR <b>ONE</b><small>CONFORT AU QUOTIDIEN</small></span></a><span>© <span id="year"></span> DOLRIR ONE. Tous droits réservés.</span></footer>
+<div class="drawer-backdrop" id="backdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Panier"><div class="drawer-head"><h2>Votre panier</h2><button id="closeCart" class="icon-button">×</button></div><div id="cartItems"></div><div class="drawer-bottom"><div class="total"><span>Total produits</span><b id="cartTotal">0 DT</b></div><button class="primary-button" id="checkout">Commander sur WhatsApp</button><small>Les frais de livraison seront confirmés par notre équipe.</small></div></aside>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
